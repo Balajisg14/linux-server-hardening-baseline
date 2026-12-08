@@ -1,157 +1,28 @@
-=== [1] NETWORK SOCKETS ===
-Netid State  Recv-Q Send-Q        Local Address:Port Peer Address:PortProcess                                                 
-udp   UNCONN 0      0                127.0.0.54:53        0.0.0.0:*    users:(("systemd-resolve",pid=385,fd=18))              
-udp   UNCONN 0      0             127.0.0.53%lo:53        0.0.0.0:*    users:(("systemd-resolve",pid=385,fd=16))              
-udp   UNCONN 0      0      10.167.74.253%enp0s3:68        0.0.0.0:*    users:(("systemd-network",pid=576,fd=36))              
-udp   UNCONN 0      0                 127.0.0.1:323       0.0.0.0:*    users:(("chronyd",pid=846,fd=4))                       
-udp   UNCONN 0      0                     [::1]:323          [::]:*    users:(("chronyd",pid=846,fd=5))                       
-tcp   LISTEN 0      4096                0.0.0.0:22        0.0.0.0:*    users:(("sshd",pid=1622,fd=3),("systemd",pid=1,fd=117))
-tcp   LISTEN 0      4096          127.0.0.53%lo:53        0.0.0.0:*    users:(("systemd-resolve",pid=385,fd=17))              
-tcp   LISTEN 0      4096             127.0.0.54:53        0.0.0.0:*    users:(("systemd-resolve",pid=385,fd=19))              
-tcp   LISTEN 0      4096                   [::]:22           [::]:*    users:(("sshd",pid=1622,fd=4),("systemd",pid=1,fd=118))
-Active Internet connections (only servers)
-Proto Recv-Q Send-Q Local Address           Foreign Address         State       PID/Program name    
-tcp        0      0 0.0.0.0:22              0.0.0.0:*               LISTEN      1/systemd           
-tcp        0      0 127.0.0.53:53           0.0.0.0:*               LISTEN      385/systemd-resolve 
-tcp        0      0 127.0.0.54:53           0.0.0.0:*               LISTEN      385/systemd-resolve 
-tcp6       0      0 :::22                   :::*                    LISTEN      1/systemd           
-udp        0      0 127.0.0.54:53           0.0.0.0:*                           385/systemd-resolve 
-udp        0      0 127.0.0.53:53           0.0.0.0:*                           385/systemd-resolve 
-udp        0      0 10.167.74.253:68        0.0.0.0:*                           576/systemd-network 
-udp        0      0 127.0.0.1:323           0.0.0.0:*                           846/chronyd         
-udp6       0      0 ::1:323                 :::*                                846/chronyd         
-=== [2] RUNNING PROCESSES ===
-USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
-root           2  0.0  0.0      0     0 ?        S    15:48   0:00 [kthreadd]
-root           3  0.0  0.0      0     0 ?        S    15:48   0:00  \_ [pool_workqueue_release]
-root           4  0.0  0.0      0     0 ?        I<   15:48   0:00  \_ [kworker/R-rcu_gp]
-root           5  0.0  0.0      0     0 ?        I<   15:48   0:00  \_ [kworker/R-sync_wq]
-root           6  0.0  0.0      0     0 ?        I<   15:48   0:00  \_ [kworker/R-kvfree_rcu_reclaim]
-root           7  0.0  0.0      0     0 ?        I<   15:48   0:00  \_ [kworker/R-slub_flushwq]
-root           8  0.0  0.0      0     0 ?        I<   15:48   0:00  \_ [kworker/R-netns]
-root          10  0.0  0.0      0     0 ?        I<   15:48   0:00  \_ [kworker/0:0H-kblockd]
-root          13  0.0  0.0      0     0 ?        I<   15:48   0:00  \_ [kworker/R-mm_percpu_wq]
-root          14  0.0  0.0      0     0 ?        S    15:48   0:00  \_ [ksoftirqd/0]
-root          15  0.0  0.0      0     0 ?        I    15:48   0:00  \_ [rcu_preempt]
-root          16  0.0  0.0      0     0 ?        S    15:48   0:00  \_ [rcu_exp_par_gp_kthread_worker/0]
-root          17  0.0  0.0      0     0 ?        S    15:48   0:00  \_ [rcu_exp_gp_kthread_worker]
-root          18  0.0  0.0      0     0 ?        S    15:48   0:00  \_ [migration/0]
-root          19  0.0  0.0      0     0 ?        S    15:48   0:00  \_ [kprobe-optimizer]
-root          20  0.0  0.0      0     0 ?        S    15:48   0:00  \_ [idle_inject/0]
-root          21  0.0  0.0      0     0 ?        S    15:48   0:00  \_ [cpuhp/0]
-root          22  0.0  0.0      0     0 ?        S    15:48   0:00  \_ [cpuhp/1]
-root          23  0.0  0.0      0     0 ?        S    15:48   0:00  \_ [idle_inject/1]
-root          24  0.0  0.0      0     0 ?        S    15:48   0:00  \_ [migration/1]
-root          25  0.0  0.0      0     0 ?        S    15:48   0:00  \_ [ksoftirqd/1]
-root          26  0.0  0.0      0     0 ?        I    15:48   0:00  \_ [kworker/1:0-ata_sff]
-root          27  0.0  0.0      0     0 ?        I<   15:48   0:00  \_ [kworker/1:0H-kblockd]
-root          28  0.0  0.0      0     0 ?        S    15:48   0:00  \_ [kdevtmpfs]
-root          29  0.0  0.0      0     0 ?        I<   15:48   0:00  \_ [kworker/R-inet_frag_wq]
-root          30  0.0  0.0      0     0 ?        I    15:48   0:00  \_ [rcu_tasks_kthread]
-root          31  0.0  0.0      0     0 ?        I    15:48   0:00  \_ [rcu_tasks_rude_kthread]
-root          33  0.0  0.0      0     0 ?        S    15:48   0:00  \_ [kauditd]
-root          34  0.0  0.0      0     0 ?        S    15:48   0:00  \_ [khungtaskd]
-root          35  0.0  0.0      0     0 ?        S    15:48   0:00  \_ [oom_reaper]
-root          36  0.0  0.0      0     0 ?        I    15:48   0:01  \_ [kworker/u8:1-events_unbound]
-root          37  0.0  0.0      0     0 ?        I<   15:48   0:00  \_ [kworker/R-writeback]
-root          38  0.0  0.0      0     0 ?        I    15:48   0:00  \_ [kworker/u8:2-events_unbound]
-root          39  0.0  0.0      0     0 ?        S    15:48   0:00  \_ [kcompactd0]
-root          40  0.0  0.0      0     0 ?        SN   15:48   0:00  \_ [ksmd]
-root          41  0.0  0.0      0     0 ?        SN   15:48   0:00  \_ [khugepaged]
-root          42  0.0  0.0      0     0 ?        I<   15:48   0:00  \_ [kworker/R-kblockd]
-root          43  0.0  0.0      0     0 ?        I<   15:48   0:00  \_ [kworker/R-blkcg_punt_bio]
-root          44  0.0  0.0      0     0 ?        I<   15:48   0:00  \_ [kworker/R-kintegrityd]
-root          45  0.0  0.0      0     0 ?        S    15:48   0:00  \_ [irq/9-acpi]
-root          46  0.0  0.0      0     0 ?        I<   15:48   0:00  \_ [kworker/R-tpm_dev_wq]
-root          47  0.0  0.0      0     0 ?        I<   15:48   0:00  \_ [kworker/R-ata_sff]
-root          48  0.0  0.0      0     0 ?        I<   15:48   0:00  \_ [kworker/R-md_bitmap]
-root          49  0.0  0.0      0     0 ?        I<   15:48   0:00  \_ [kworker/R-md_llbitmap_io]
-root          50  0.0  0.0      0     0 ?        I<   15:48   0:00  \_ [kworker/R-md_llbitmap_unplug]
-root          51  0.0  0.0      0     0 ?        I<   15:48   0:00  \_ [kworker/R-edac-poller]
-root          52  0.0  0.0      0     0 ?        I<   15:48   0:00  \_ [kworker/R-devfreq_wq]
-root          53  0.0  0.0      0     0 ?        S    15:48   0:00  \_ [watchdogd]
-root          54  0.0  0.0      0     0 ?        I<   15:48   0:00  \_ [kworker/R-quota_events_unbound]
-root          55  0.0  0.0      0     0 ?        S    15:48   0:00  \_ [kswapd0]
-root          56  0.0  0.0      0     0 ?        S    15:48   0:00  \_ [ecryptfs-kthread]
-root          57  0.0  0.0      0     0 ?        I<   15:48   0:00  \_ [kworker/R-kthrotld]
-root          58  0.0  0.0      0     0 ?        I<   15:48   0:00  \_ [kworker/R-acpi_thermal_pm]
-root          59  0.0  0.0      0     0 ?        S    15:48   0:00  \_ [scsi_eh_0]
-root          60  0.0  0.0      0     0 ?        I<   15:48   0:00  \_ [kworker/R-scsi_tmf_0]
-root          61  0.0  0.0      0     0 ?        S    15:48   0:00  \_ [scsi_eh_1]
-root          62  0.0  0.0      0     0 ?        I<   15:48   0:00  \_ [kworker/R-scsi_tmf_1]
-root          64  0.0  0.0      0     0 ?        I    15:48   0:00  \_ [kworker/u8:4-events_power_efficient]
-root          65  0.0  0.0      0     0 ?        I<   15:48   0:00  \_ [kworker/R-mld]
-root          66  0.0  0.0      0     0 ?        I<   15:48   0:00  \_ [kworker/R-ipv6_addrconf]
-root          67  0.0  0.0      0     0 ?        I<   15:48   0:00  \_ [kworker/R-kstrp]
-root          69  0.0  0.0      0     0 ?        I<   15:48   0:00  \_ [kworker/u9:0]
-root          83  0.0  0.0      0     0 ?        I<   15:48   0:00  \_ [kworker/R-charger_manager]
-root          84  0.0  0.0      0     0 ?        I    15:48   0:00  \_ [kworker/0:3-events]
-root         147  0.5  0.0      0     0 ?        I    15:48   0:06  \_ [kworker/1:2-ata_sff]
-root         255  0.0  0.0      0     0 ?        S    15:48   0:00  \_ [scsi_eh_2]
-root         256  0.0  0.0      0     0 ?        I<   15:48   0:00  \_ [kworker/R-scsi_tmf_2]
-root         276  0.3  0.0      0     0 ?        S    15:48   0:03  \_ [jbd2/sda2-8]
-root         277  0.0  0.0      0     0 ?        I<   15:48   0:00  \_ [kworker/R-ext4-rsv-conversion]
-root         343  0.0  0.0      0     0 ?        I<   15:48   0:00  \_ [kworker/R-kmpathd]
-root         345  0.0  0.0      0     0 ?        I<   15:48   0:00  \_ [kworker/R-kmpath_handlerd]
-root         391  0.0  0.0      0     0 ?        S    15:48   0:00  \_ [psimon]
-root         441  0.0  0.0      0     0 ?        I<   15:48   0:00  \_ [kworker/0:2H-kblockd]
-root         528  0.0  0.0      0     0 ?        S    15:48   0:00  \_ [irq/18-vmwgfx]
-root         535  0.0  0.0      0     0 ?        I<   15:48   0:00  \_ [kworker/R-ttm]
-root         648  0.0  0.0      0     0 ?        I<   15:48   0:00  \_ [kworker/R-cfg80211]
-root        1545  0.0  0.0      0     0 ?        S    15:58   0:00  \_ [psimon]
-root        1581  0.0  0.0      0     0 ?        I<   15:58   0:00  \_ [kworker/1:2H-events_highpri]
-root        1620  0.4  0.0      0     0 ?        I    15:59   0:01  \_ [kworker/0:1-mm_percpu_wq]
-root        1823  0.6  0.0      0     0 ?        I    16:07   0:00  \_ [kworker/1:1-mm_percpu_wq]
-root        1844  0.0  0.0      0     0 ?        I    16:07   0:00  \_ [kworker/0:0]
-root           1  0.3  1.1  25060 16332 ?        Ss   15:48   0:04 /usr/lib/systemd/systemd --switched-root --system --deserialize=56
-root         324  0.0  1.2  50712 18532 ?        S<s  15:48   0:00 /usr/lib/systemd/systemd-journald
-root         368  0.0  0.6 279492  9644 ?        SLsl 15:48   0:00 /usr/sbin/multipathd -d -s
-systemd+     385  0.0  0.9  22580 14672 ?        Ss   15:48   0:00 /usr/lib/systemd/systemd-resolved
-root         390  0.0  0.8  38736 12860 ?        Ss   15:48   0:00 /usr/lib/systemd/systemd-udevd
-root        1842  7.1  0.4  38740  6924 ?        S    16:07   0:00  \_ (udev-worker)
-systemd+     576  0.0  0.8  21384 12256 ?        Ss   15:48   0:00 /usr/lib/systemd/systemd-networkd
-root         802  0.0  0.1   2888  2012 ?        Ss   15:48   0:00 /bin/sh /usr/lib/systemd/scripts/chronyd-starter.sh -n -F 1
-_chrony      846  0.0  0.5  20424  7628 ?        S    15:48   0:00  \_ /usr/sbin/chronyd -n -F 1
-_chrony      858  0.0  0.1  12096  2444 ?        S    15:48   0:00      \_ /usr/sbin/chronyd -n -F 1
-message+     803  0.0  0.3   8840  5496 ?        Ss   15:48   0:00 @dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
-root         808  0.0  2.0  44120 29896 ?        Ss   15:48   0:00 /usr/bin/python3 /usr/bin/networkd-dispatcher --run-startup-triggers
-root         810  2.0  3.1 1960124 45796 ?       Ssl  15:48   0:24 /usr/lib/snapd/snapd
-root         812  0.0  0.6  18540  9592 ?        Ss   15:48   0:00 /usr/lib/systemd/systemd-logind
-root         835  0.0  0.3   8756  5592 ?        Ss   15:48   0:00 login -- balu1234
-balu1234    1011  0.0  0.3   6104  5508 tty1     Ss+  15:48   0:00  \_ -bash
-balu1234     989  0.0  0.8  22016 13092 ?        Ss   15:48   0:00 /usr/lib/systemd/systemd --user
-balu1234     992  0.0  0.2  23016  4096 ?        S    15:48   0:00  \_ (sd-pam)
-polkitd     1088  0.0  0.6 380588  9084 ?        Ssl  15:50   0:00 /usr/lib/polkit-1/polkitd --no-debug --log-level=notice
-root        1127  0.0  0.8  18532 12612 ?        Ss   15:55   0:00 sshd-session: balu1234 [priv]
-balu1234    1147  0.1  0.5  18692  7788 ?        S    15:55   0:01  \_ sshd-session: balu1234@pts/0
-balu1234    1148  0.0  0.3   6100  5572 pts/0    Ss   15:55   0:00      \_ -bash
-balu1234    1835  0.0  0.2   6100  3500 pts/0    S+   16:07   0:00          \_ -bash
-balu1234    1850  150  0.3   7212  4504 pts/0    R+   16:07   0:00          |   \_ ps auxf
-balu1234    1836  0.0  0.5  17652  7828 pts/0    S+   16:07   0:00          \_ tee /home/balu1234/hardening-project/before_audit.txt
-root        1622  0.0  0.5  10748  7896 ?        Ss   15:59   0:00 sshd: /usr/sbin/sshd -D [listener] 0 of 10-100 startups
-=== [3] SUID/SGID BINARIES ===
-/usr/sbin/pam_extrausers_chkpwd
-/usr/sbin/unix_chkpwd
-/usr/bin/su
-/usr/bin/passwd
-/usr/bin/chsh
-/usr/bin/chfn
-/usr/bin/umount
-/usr/bin/expiry
-/usr/bin/ssh-agent
-/usr/bin/sudo.ws
-/usr/bin/gpasswd
-/usr/bin/fusermount3
-/usr/bin/chage
-/usr/bin/mount
+=== [1] UFW FIREWALL ===
+Status: active
+Logging: on (low)
+Default: deny (incoming), allow (outgoing), disabled (routed)
+New profiles: skip
+
+To                         Action      From
+--                         ------      ----
+22/tcp                     ALLOW IN    Anywhere                  
+22/tcp (v6)                ALLOW IN    Anywhere (v6)             
+
+=== [2] SSH EFFECTIVE CONFIG ===
+maxauthtries 3
+permitrootlogin no
+passwordauthentication no
+allowusers balu1234
+=== [3] NON-STANDARD SUID/SGID BINARIES ===
 /usr/lib/openssh/ssh-keysign
 /usr/lib/cargo/bin/su
 /usr/lib/cargo/bin/sudo
 /usr/lib/dbus-1.0/dbus-daemon-launch-helper
-/usr/local/bin/backup_find
-=== [4] CRON JOBS & PERMISSIONS ===
-/etc/crontab:1:* * * * * root /tmp/sys_check.sh
+=== [4] CRON & SHADOW PERMISSIONS ===
 /etc/cron.d/e2scrub_all:1:30 3 * * 0 root test -e /run/systemd/system || SERVICE_MODE=1 /usr/libexec/e2fsprogs/e2scrub_all_cron
 /etc/cron.d/e2scrub_all:2:10 3 * * * root test -e /run/systemd/system || SERVICE_MODE=1 /sbin/e2scrub_all -A -r
--rw-r--r-- 1 root shadow 910 Dec  7 15:56 /etc/shadow
--rwxrwxrwx 1 root root    44 Dec  7 15:57 /tmp/sys_check.sh
+-rw-r----- 1 root shadow 850 Dec  8 04:45 /etc/shadow
+=== [5] TOP FAILED SSH IPs ===
+     33 10.167.74.199
+     19 192.168.33.8
