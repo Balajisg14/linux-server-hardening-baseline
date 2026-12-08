@@ -1,0 +1,38 @@
+=== [1] UFW FIREWALL ===
+Status: active
+Logging: on (low)
+Default: deny (incoming), allow (outgoing), disabled (routed)
+New profiles: skip
+
+To                         Action      From
+--                         ------      ----
+22/tcp                     ALLOW IN    10.167.74.199             
+
+=== [2] SSH EFFECTIVE CONFIG ===
+maxauthtries 3
+permitrootlogin no
+passwordauthentication yes
+allowusers balu1234
+=== [3] SUID/SGID BINARIES ===
+/usr/sbin/pam_extrausers_chkpwd
+/usr/sbin/unix_chkpwd
+/usr/bin/su
+/usr/bin/passwd
+/usr/bin/chsh
+/usr/bin/chfn
+/usr/bin/umount
+/usr/bin/expiry
+/usr/bin/ssh-agent
+/usr/bin/sudo.ws
+/usr/bin/gpasswd
+/usr/bin/fusermount3
+/usr/bin/chage
+/usr/bin/mount
+/usr/lib/openssh/ssh-keysign
+/usr/lib/cargo/bin/su
+/usr/lib/cargo/bin/sudo
+/usr/lib/dbus-1.0/dbus-daemon-launch-helper
+=== [4] CRON & SHADOW PERMISSIONS ===
+/etc/cron.d/e2scrub_all:1:30 3 * * 0 root test -e /run/systemd/system || SERVICE_MODE=1 /usr/libexec/e2fsprogs/e2scrub_all_cron
+/etc/cron.d/e2scrub_all:2:10 3 * * * root test -e /run/systemd/system || SERVICE_MODE=1 /sbin/e2scrub_all -A -r
+-rw-r----- 1 root shadow 830 Dec  7 16:24 /etc/shadow

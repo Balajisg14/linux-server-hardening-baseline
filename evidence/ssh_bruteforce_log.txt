@@ -1,0 +1,6 @@
+=== SSH Brute-Force Detection (grep / sed / awk) ===
+Command:
+sudo journalctl -u ssh | grep -E "Failed password|authenticating user|Invalid user" | grep -oE '([0-9]{1,3}\.){3}[0-9]{1,3}' | sort | uniq -c | sort -nr
+
+Result:
+     10 10.167.74.199
