@@ -22,7 +22,8 @@ allowusers balu1234
 === [4] CRON & SHADOW PERMISSIONS ===
 /etc/cron.d/e2scrub_all:1:30 3 * * 0 root test -e /run/systemd/system || SERVICE_MODE=1 /usr/libexec/e2fsprogs/e2scrub_all_cron
 /etc/cron.d/e2scrub_all:2:10 3 * * * root test -e /run/systemd/system || SERVICE_MODE=1 /sbin/e2scrub_all -A -r
--rw-r----- 1 root shadow 850 Dec  8 04:45 /etc/shadow
+-rw-r----- 1 root shadow 870 Dec 10 06:00 /etc/shadow
 === [5] TOP FAILED SSH IPs ===
-     33 10.167.74.199
-     19 192.168.33.8
+     59 192.168.33.8
+     36 10.167.74.199
+      2 10.79.85.199

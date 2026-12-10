@@ -2,6 +2,7 @@
 set -e
 
 TARGET_IP="${1:-192.168.33.9}"
+TARGER_IP="${2:-10.167.74.253}"
 USER="balu1234"
 KEY="$HOME/.ssh/lab_key"
 BASE_DIR="$HOME/linux-server-hardening-baseline"
